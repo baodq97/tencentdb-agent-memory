@@ -1,6 +1,6 @@
 {
   "name": "@baodq97/tmem",
-  "version": "0.9.1",
+  "version": "0.9.2",
   "description": "tmem — local long-term memory CLI for AI coding agents: L0→L3 memory tiers, hybrid FTS+vector recall, two-clock persona, health doctor, and a read-only visualiser.",
   "bin": {
     "tmem": "./scripts/tmem.js"
@@ -11,7 +11,8 @@
   "files": [
     "scripts/",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "NOTICE"
   ],
   "keywords": [
     "memory",
@@ -36,7 +37,12 @@
     "node": ">=24"
   },
   "dependencies": {
-    "node-llama-cpp": "^3.16.2",
+    "node-llama-cpp": "^3.22.4",
     "sqlite-vec": "0.1.7-alpha.2"
+  },
+  "overrides": {
+    "cmake-js": {
+      "tar": "^8.1.12"
+    }
   }
 }
