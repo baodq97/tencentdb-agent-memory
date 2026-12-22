@@ -3,6 +3,22 @@
 All notable changes to this plugin are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/); this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.9.2] — 2026-12-22
+
+Dependency security release. No runtime behaviour of `tmem` changes.
+
+### Security
+- `node-llama-cpp` floor raised to `^3.22.4`, which moves `simple-git`,
+  `@simple-git/argv-parser`, `cross-spawn` and `semver` past their published advisories.
+- `tar` overridden to `^8.1.12` under `cmake-js`, whose 8.x line still pins `tar` 7. npm applies
+  `overrides` only from the root project, so this covers the plugin and a repo checkout but NOT
+  `npm i -g @baodq97/tmem`, which still resolves `tar` 7 until upstream updates. `cmake-js` uses
+  `tar` to unpack downloaded Node headers when llama.cpp is compiled from source.
+
+### Changed
+- `LICENSE` is now the unmodified MIT text so tooling can detect it; the upstream Tencent
+  attribution moved to `NOTICE`, which ships in the npm package.
+
 ## [0.9.1] — 2026-09-07
 
 Republishes 0.9.0, which never reached npm. `test/consolidate_lock_queue.test.js` stubbed

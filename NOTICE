@@ -1,0 +1,11 @@
+tencentdb-agent-memory
+Copyright (c) 2026 tencentdb-agent-memory plugin contributors
+
+This plugin is a Claude Code port of the upstream "TencentDB Agent Memory"
+project (https://github.com/Tencent/TencentDB-Agent-Memory), which is also
+MIT-licensed:
+
+    Copyright (C) 2026 Tencent. All rights reserved.
+
+The MIT permission notice and warranty disclaimer in the LICENSE file apply to
+the upstream work as well.
